@@ -1,4 +1,4 @@
-![Илья Мусаев — разработчик ИИ-сервисов и бизнес-приложений](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/main/assets/ilya.svg)
+![Илья Мусаев. Разрабатываю AI-системы для прикладных задач.](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/91bcacdd27ca330cd4f4abab01277f4911262abb/assets/profile-cover.png)
 
 Около четырёх лет я работал с 1С. Сейчас помогаю командам разбирать входящую почту, находить договорённости в переписке и проверять отгрузки. Беру на себя весь путь от разговора с будущими пользователями до разработки и запуска приложения.
 
@@ -6,26 +6,26 @@
 
 ## Избранные проекты
 
-[![1С × Perplexity. Аналитика заказов и отгрузок](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/main/assets/analytica.svg)](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
+[![1С × Perplexity](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/8aa6957052a5819602bfbd9823ef074c92fe6559/assets/analytica.svg)](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
 
-**[1С × Perplexity ↗](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)** · Внедрено
+**[1С × Perplexity](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)**
 
-Разработал и внедрил сервис для анализа заказов и отгрузок в 1С. **Руководитель уже пользуется им в работе.** Он может задать вопрос в чате, увидеть расчёт и проверить ответ по документам.
+[![Секретариат](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/8aa6957052a5819602bfbd9823ef074c92fe6559/assets/secretariat.svg)](https://github.com/Bakunin-dev/secretariat#readme-ov-file)
 
-[![Секретариат. Распределение входящей почты](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/main/assets/secretariat.svg)](https://github.com/Bakunin-dev/secretariat#readme-ov-file)
+**[Секретариат](https://github.com/Bakunin-dev/secretariat#readme-ov-file)**
 
-**[Секретариат ↗](https://github.com/Bakunin-dev/secretariat#readme-ov-file)** · Внутреннее приложение
+[![Mail Agent](https://raw.githubusercontent.com/Bakunin-dev/mail-agent-runtime/7249b617dd088bb19e0ca40c1cc5a31ea957469e/assets/mail.svg)](https://github.com/Bakunin-dev/mail-agent-runtime#readme-ov-file)
 
-С нуля разработал общую очередь для пяти сотрудников. Вместе они разбирали **20–100 писем в день**. Приложение подсказывает, кому передать письмо, а сотрудник проверяет и подтверждает выбор.
+**[Mail Agent](https://github.com/Bakunin-dev/mail-agent-runtime#readme-ov-file)**
 
-## Ещё два проекта
+[![Potter](https://raw.githubusercontent.com/Bakunin-dev/book-to-audiobook-ai/eb47bbcc633a6a0493e66bb01dc21e7b893899c1/assets/potter.svg)](https://github.com/Bakunin-dev/book-to-audiobook-ai#readme-ov-file)
 
-**[Mail Agent ↗](https://github.com/Bakunin-dev/mail-agent-runtime#readme-ov-file)** · Поиск по переписке  
-Сотрудник описывает, о чём шла речь и когда. Ассистент находит нужные письма и помогает восстановить договорённости. В часы пик с ним работали до **150 человек одновременно**.
+**[Potter](https://github.com/Bakunin-dev/book-to-audiobook-ai#readme-ov-file)**
 
-**[Potter ↗](https://github.com/Bakunin-dev/book-to-audiobook-ai#readme-ov-file)** · Приложение для частного клиента  
-Объединил перевод, озвучку по ролям и плеер. С помощью приложения клиент перевёл с китайского на русский и озвучил **больше 15 книг**.
+## Как я работаю
 
----
+![От примера задачи до проверки результата. Как сотрудник получает предложение создать задачу в CRM по письму и принимает решение.](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/91bcacdd27ca330cd4f4abab01277f4911262abb/assets/work-process.gif)
 
-**Обсудим вашу задачу?** [Напишите мне в Telegram · @mia_ops](https://t.me/mia_ops)
+<sub>[Посмотреть схему без анимации](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/91bcacdd27ca330cd4f4abab01277f4911262abb/assets/work-process-still.png)</sub>
+
+[![Обсудить задачу с Ильёй в Telegram · @mia_ops](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/91bcacdd27ca330cd4f4abab01277f4911262abb/assets/contact.png)](https://t.me/mia_ops)
