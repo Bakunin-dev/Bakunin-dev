@@ -8,7 +8,7 @@
 
 **[1С × Perplexity](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)**
 
-[![Секретариат](https://raw.githubusercontent.com/Bakunin-dev/Bakunin-dev/8aa6957052a5819602bfbd9823ef074c92fe6559/assets/secretariat.svg)](https://github.com/Bakunin-dev/secretariat#readme-ov-file)
+[![Секретариат. ИИ разбирает почту. Секретарь подтверждает.](https://raw.githubusercontent.com/Bakunin-dev/secretariat/4d567fc65b5a7f3d49178023a2a4d426e25329b2/assets/secretariat.svg)](https://github.com/Bakunin-dev/secretariat#readme-ov-file)
 
 **[Секретариат](https://github.com/Bakunin-dev/secretariat#readme-ov-file)**
 
