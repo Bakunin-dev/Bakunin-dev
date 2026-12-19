@@ -1,7 +1,7 @@
 [← Илья Мусаев · Все проекты](https://github.com/Bakunin-dev)
 
-[![1С × Perplexity](../assets/analytica.svg)](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
+[![1С × AI](../assets/analytica.svg)](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)
 
-Я разработал и внедрил сервис для анализа заказов и отгрузок в 1С. Руководитель уже пользуется им в работе.
+ИИ находит заказы клиента в 1С, сопоставляет отгрузки и платежи и показывает, какие документы требуют проверки.
 
-**[Открыть кейс «1С × Perplexity» →](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)**
+**[Открыть кейс «1С × AI» →](https://github.com/Bakunin-dev/analytica-1s#readme-ov-file)**
